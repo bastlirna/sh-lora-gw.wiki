@@ -1,0 +1,9 @@
+## Requirements
+Link to [Issue #2](https://github.com/bastlirna/sh-lora-gw/issues/2)
+* RPi3
+* iC880A
+* power supply connector
+* thermometer, humidity, barometer (BMP280)
+* status LED
+* temper
+* mounting for RPi cooler (like heatcube in Turris)

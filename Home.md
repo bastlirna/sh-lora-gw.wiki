@@ -1,1 +1,1 @@
-Welcome to the sh-lora-gw wiki!
+# SH LoRa GW

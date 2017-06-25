@@ -7,3 +7,7 @@ Link to [Issue #2](https://github.com/bastlirna/sh-lora-gw/issues/2)
 * status LED
 * temper
 * mounting for RPi cooler (like heatcube in Turris)
+
+## Inspiration
+
+* https://github.com/ch2i/iC880A-Raspberry-PI

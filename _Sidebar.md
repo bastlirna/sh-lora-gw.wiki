@@ -1,4 +1,6 @@
 * Requirements
   * [PCB](PCB-Requirements)
-* [BOM](bom)
+* Build
+  * [BOM](bom)
+* [Log](log)
 * [External links](External-links)

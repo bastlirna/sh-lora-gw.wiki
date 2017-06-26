@@ -4,7 +4,8 @@ Link to [Issue #2](https://github.com/bastlirna/sh-lora-gw/issues/2)
 * iC880A
 * power supply connector
 * thermometer, humidity, barometer (BMP280)
-* status LED
+* status LED on PCB
+* external status LED (visible through transparent hole plug in AL case)
 * temper
 * mounting for RPi cooler (like heatcube in Turris)
 * watchdog for RPi

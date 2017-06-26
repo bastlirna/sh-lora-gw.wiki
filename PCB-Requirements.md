@@ -2,7 +2,7 @@
 Link to [Issue #2](https://github.com/bastlirna/sh-lora-gw/issues/2)
 * RPi3
 * iC880A
-* power supply connector
+* power supply connector (+ fuse & polarity protection)
 * thermometer, humidity, barometer (BMP280)
 * status LED on PCB
 * external status LED (visible through transparent hole plug in AL case)

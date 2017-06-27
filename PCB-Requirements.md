@@ -8,7 +8,8 @@ Link to [Issue #2](https://github.com/bastlirna/sh-lora-gw/issues/2)
 * external status LED (visible through transparent hole plug in AL case)
 * temper
 * mounting for RPi cooler (like heatcube in Turris)
-* watchdog for RPi
+* watchdog for RPi (footprint)
+* GPS (footprint)
 
 ## Inspiration
 
